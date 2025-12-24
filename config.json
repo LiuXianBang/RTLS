@@ -1,0 +1,13 @@
+{
+    "serial": {
+        "baudrate": 460800,
+        "bytesize": 8,
+        "parity": "N",
+        "stopbits": 1,
+        "timeout": 1.0
+    },
+    "device": {
+        "last_port": "",
+        "auto_connect": true
+    }
+}
